@@ -1,0 +1,223 @@
+Build a modern, clean, and highly interactive frontend UI for an AI-powered web app called **"Exam War Room"** designed for CBSE Class 10 students.
+
+TECH STACK:
+
+* Python
+* Streamlit (latest version)
+* Must be responsive (desktop-first, tablet-friendly)
+* Use session state for navigation
+* Modular code structure (functions for each section)
+
+---
+
+🎯 CORE DESIGN GOAL:
+The UI should feel like a **mission control dashboard + gaming interface**, not a boring study app.
+
+Theme:
+
+* Dark mode default
+* Colors: Black / Dark Blue / Neon Green / Orange highlights
+* Fonts: Clean, modern, slightly futuristic
+* Feel: "War Room", "Command Center", "AI Dashboard"
+
+---
+
+📌 MAIN LAYOUT STRUCTURE:
+
+1. SIDEBAR (Navigation)
+   Include:
+
+* Logo: "Exam War Room"
+* Sections:
+
+  * Dashboard
+  * AI Tutor
+  * Doubt Solver
+  * Study Planner
+  * Mock Tests
+  * Notes Chatbot
+  * Performance
+* User info (name, streak, XP)
+
+---
+
+2. DASHBOARD (HOME SCREEN)
+
+Show:
+
+* 📅 Exam Countdown (per subject)
+* 📊 Readiness Score (big number with progress bar)
+* 🔥 Study Streak
+* 📈 Mock Test Trend (line chart)
+* 🎯 Weak Topic Spotlight (Top 3)
+* 📚 Today's Plan (cards UI)
+* ⏱ Time Studied This Week
+
+Make it visually rich using:
+
+* Streamlit columns
+* Progress bars
+* Charts (use st.line_chart / st.metric)
+
+---
+
+3. AI TUTOR PAGE
+
+UI Features:
+
+* Topic selector dropdown (Subject → Chapter → Topic)
+* "Start Learning" button
+
+When active:
+
+* Show step-by-step explanation blocks
+* After each step:
+
+  * "Did you understand?" buttons (Yes / No)
+
+If Yes:
+→ Move to next step
+
+If No:
+→ Show simplified explanation
+
+At bottom:
+
+* Generate Practice Questions button
+
+---
+
+4. DOUBT SOLVER PAGE
+
+Include:
+
+* Input box (large textarea)
+* Upload image option (for future OCR)
+* "Solve Now" button
+
+Output:
+
+* Step-by-step solution
+* Highlight formulas used
+* Clean formatting
+
+---
+
+5. STUDY PLANNER (WAR ROOM)
+
+Show:
+
+* Calendar-like layout OR daily task cards
+
+Each day:
+
+* Topics to study
+* Time blocks (Pomodoro style)
+* Status:
+
+  * Not Started
+  * In Progress
+  * Completed
+
+Include:
+
+* Checkbox interaction
+* Auto progress tracking
+
+---
+
+6. MOCK TEST PAGE
+
+Show:
+
+* Test types:
+
+  * Full Test
+  * Chapter Test
+  * Speed Quiz
+
+When test starts:
+
+* Timer at top
+* Questions with options
+* Navigation panel (Question 1, 2, 3…)
+
+After submit:
+
+* Score
+* Basic analysis (correct vs wrong)
+
+---
+
+7. NOTES CHATBOT (RAG UI)
+
+Include:
+
+* File uploader (PDF, DOCX)
+* Chat interface:
+
+  * User message
+  * AI response
+* Show:
+
+  * "Answer sourced from Page X"
+
+---
+
+8. PERFORMANCE DASHBOARD
+
+Show:
+
+* Subject-wise heatmap (use colored blocks)
+* Chapter completion progress
+* SWOT:
+
+  * Strengths
+  * Weaknesses
+* Mock test history
+
+---
+
+⚙️ FUNCTIONAL REQUIREMENTS:
+
+* Use st.session_state for page navigation
+
+* Modular functions:
+
+  * render_dashboard()
+  * render_ai_tutor()
+  * render_doubt_solver()
+    etc.
+
+* Use placeholders (fake data) for now
+
+* Clean UI spacing and alignment
+
+* Avoid clutter
+
+---
+
+✨ EXTRA (IMPORTANT):
+
+* Add gamification elements:
+
+  * XP points
+  * Levels (Cadet → General)
+* Add subtle animations using Streamlit tricks
+* Make UI feel premium
+
+---
+
+📦 OUTPUT:
+
+* Provide COMPLETE working Streamlit code
+* Single file (app.py)
+* Well structured and readable
+
+---
+
+IMPORTANT:
+Do NOT build backend logic yet.
+Focus ONLY on frontend UI + structure.
+
+This should look like a real startup product, not a school project.
